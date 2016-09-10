@@ -1,4 +1,4 @@
-
+qweqweweqw
 `--DROP TABLE public.puesto;`
 `--DROP TABLE public.sector_puesto;`
 `--DROP TABLE public.rol_func;`

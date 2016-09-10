@@ -1,13 +1,17 @@
 
 `--DROP TABLE public.puesto;`
-***
-
 `--DROP TABLE public.sector_puesto;`
+
 `--DROP TABLE public.rol_func;`
+
 `--DROP TABLE public.puesto_transf;`
+
 `--DROP TABLE public.display;`
+
 `--DROP TABLE public.sector;`
+
 `--DROP TABLE public.funcionario;`
+
 `--DROP TABLE public.rol;`
 
 `DROP SCHEMA public CASCADE;`
